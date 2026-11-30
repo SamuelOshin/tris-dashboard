@@ -7,7 +7,8 @@
 [![Swagger Docs](https://img.shields.io/badge/Swagger-API%20Interactive%20Docs-85EA2D?style=for-the-badge&logo=swagger)](https://tris-backend.fastapicloud.dev/docs)
 [![Python Version](https://img.shields.io/badge/Python-3.12+-3776AB?style=for-the-badge&logo=python)](https://www.python.org/)
 [![Database PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL%2016-336791?style=for-the-badge&logo=postgresql)](https://www.postgresql.org)
-[![Test Suite](https://img.shields.io/badge/Tests-127%2F127%20Passing%20(100%25)-brightgreen?style=for-the-badge)](https://github.com/SamuelOshin/tris-dashboard)
+[![CI](https://img.shields.io/github/actions/workflow/status/SamuelOshin/tris-dashboard/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/SamuelOshin/tris-dashboard/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 [![Release](https://img.shields.io/badge/Release-v1.4.0-blue?style=for-the-badge)](https://github.com/SamuelOshin/tris-dashboard/tree/release/v1.4)
 
 ---
